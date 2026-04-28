@@ -1,0 +1,8 @@
+D:\25.11.6501\LatihanMethod\LatihanClassMethod_6501\bin\Debug\LatihanClassMethod_6501.exe.config
+D:\25.11.6501\LatihanMethod\LatihanClassMethod_6501\bin\Debug\LatihanClassMethod_6501.exe
+D:\25.11.6501\LatihanMethod\LatihanClassMethod_6501\bin\Debug\LatihanClassMethod_6501.pdb
+D:\25.11.6501\LatihanMethod\LatihanClassMethod_6501\obj\Debug\LatihanClassMethod_6501.csproj.AssemblyReference.cache
+D:\25.11.6501\LatihanMethod\LatihanClassMethod_6501\obj\Debug\LatihanClassMethod_6501.csproj.SuggestedBindingRedirects.cache
+D:\25.11.6501\LatihanMethod\LatihanClassMethod_6501\obj\Debug\LatihanClassMethod_6501.csproj.CoreCompileInputs.cache
+D:\25.11.6501\LatihanMethod\LatihanClassMethod_6501\obj\Debug\LatihanClassMethod_6501.exe
+D:\25.11.6501\LatihanMethod\LatihanClassMethod_6501\obj\Debug\LatihanClassMethod_6501.pdb
